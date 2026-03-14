@@ -1,8 +1,9 @@
 // 1
-const button = document.querySelector(".button")
-const text = document.querySelector(".text")
+const button = document.querySelector("#button")
+const text = document.querySelector("#input")
 
-button.textContent = text.textContent
+button.textContent = text.value;
+
 
 // 2
 const img = document.querySelector(".img")
